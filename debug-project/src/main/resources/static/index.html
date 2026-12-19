@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>StagePass — Live music awaits</title>
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<header class="site-header"><div class="shell nav">
+<a class="logo" href="#" aria-label="StagePass home"><span class="logo-mark">S</span>stage<span>pass.</span></a>
+<nav aria-label="Main navigation"><button class="nav-item active" data-page="concerts">Discover</button><button class="nav-item" data-page="artists">Artists</button><button class="nav-item" data-page="venues">Venues</button></nav>
+<button class="ticket-link" data-page="bookings">My bookings <span>↗</span></button>
+</div></header>
+<main class="shell">
+<section class="hero" id="hero">
+<div class="hero-copy"><p class="eyebrow"><span class="live-dot"></span> LIVE MUSIC IN AMSTERDAM</p><h1>Good nights.<br><em>Great music.</em></h1><p>Discover your next unforgettable live show. Find your favorite artists and book your spot.</p><button class="primary" id="explore">Explore concerts <span>↘</span></button></div>
+<div class="hero-art" aria-hidden="true"><div class="orbit o1"></div><div class="orbit o2"></div><div class="orbit o3"></div><div class="art-center">LIVE<br><span>LOUD.</span></div><div class="art-caption">STAGEPASS / AMSTERDAM</div></div>
+</section>
+<section class="content" id="content" tabindex="-1">
+<div class="section-heading"><div><p class="eyebrow" id="section-kicker">FIND YOUR NEXT SHOW</p><h2 id="section-title">Upcoming concerts</h2></div><span class="count" id="count"></span></div>
+<div id="controls" class="controls"><label class="search"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Search concerts, artists or venues" aria-label="Search"></label><select id="genre" aria-label="Filter by genre"><option value="">All genres</option></select><select id="date-filter" aria-label="Filter by date"><option value="upcoming">Upcoming</option><option value="all">All concerts</option></select></div>
+<div id="status" role="status"></div><div class="cards" id="cards"></div>
+</section>
+</main>
+<footer><div class="shell footer"><a class="logo" href="#"><span class="logo-mark">S</span>stage<span>pass.</span></a><span>StagePass learning project • Concert data from your Spring Boot API</span></div></footer>
+<dialog id="booking-dialog"><div id="dialog-content"></div></dialog>
+<noscript>Please enable JavaScript to use StagePass.</noscript>
+</body></html>
